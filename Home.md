@@ -1,2 +1,2 @@
 OK fellow devs: the index.html is the main thing, used to format the site. Numbers.js and index.css are both used in index.html (referenced at the top) and are for javascript and CSS respectively. Also, you can use any JS inside the <script> tag that is at the bottom. However, since we are refrencing numbers.js, you can put it there and variables/functions will still work in index.html. Now, code!
-Also, look at PULL_REQUEST_TEMPLATE and CONTRIBUTORS.md.
+Also, look at PULL_REQUEST_TEMPLATE.md and CONTRIBUTING.md.
