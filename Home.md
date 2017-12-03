@@ -1,1 +1,1 @@
-Welcome to the merp101.github.io wiki! This game is for getting many layers, actually infinite layers, about 1.8e308 layers, meaning 1.8 * 10^308. Happy layering!
+OK fellow devs: the index.html is the main thing, used to format the site. Numbers.js and index.css are both used in index.html (referenced at the top) and are for javascript and CSS respectively. Also, you can use any JS inside the <script> tag that is at the bottom. However, since we are refrencing numbers.js, you can put it there and variables/functions will still work in index.html. Now, code!
